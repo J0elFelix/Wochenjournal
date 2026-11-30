@@ -13,7 +13,7 @@
 ---
 ## Donnerstag:
 
-##### Text
+##### Am Morgen habe ich noch Mit Matti einen Termin vereinbart damit wir uns kurz absprechen können und Arianna hat uns geschrieben das wir noch kein Design haben und wir sicher bis nächste Woche warten müssen. Danach habe ich noch für das Projekt in der Schule gearbeitet und dann war auch schon der Austausch. Am Nachmittag hatte ich mit Arianna einen kurzen Call um anzuschauen wie es mit dem Design aussieht. 
 
 ---
 ## Freitag
