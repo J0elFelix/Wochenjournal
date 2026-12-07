@@ -17,7 +17,7 @@
 ##### - [[2025/Kalenderwoche 46]]
 ##### - [[2025/Kalenderwoche 47]]
 ##### - [[2025/Kalenderwoche 48]]
-##### - [[Kalenderwoche 49]]
+##### - [[2025/Kalenderwoche 49]]
 ##### - [[Kalenderwoche 50]]
 ##### - [[Kalenderwoche 51]]
 ##### - [[Kalenderwoche 52]] 
@@ -69,3 +69,4 @@
 ##### - [[2026/Kalenderwoche 46|Kalenderwoche 46]]
 ##### - [[2026/Kalenderwoche 47|Kalenderwoche 47]]
 ##### - [[2026/Kalenderwoche 48|Kalenderwoche 48]]
+##### - [[2026/Kalenderwoche 49|Kalenderwoche 49]]
