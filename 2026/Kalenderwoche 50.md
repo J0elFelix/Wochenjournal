@@ -13,7 +13,7 @@
 ---
 ## Donnerstag:
 
-##### Text
+##### Heute hat Matti noch meinen Branch gemerged und somit sind wir gut unterwegs. Danach habe ich noch probiert die URLs zum laufen zu bringen. Ich habe es dann nicht geschafft aber denn fehler gefunden. Es wird noch eine Alte ID verwendet. Joel hat dann gemeint ich soll mal einen Sync auf dem Argo CD machen und danach einmal löschen. Bei der Admin URL hat dies funktioniert aber bei der DEV URL nicht. Ich musste dann im Infrastructure Repo die Version selber hochmachen und dann haben dann auch beide funktioniert. Damit der Content aber nun nicht nur Lokal bei uns ist sondern auch auf dem Dev System habe ich begonnen denn Usync Publisher zu installieren. Ich habe dafür einen MR erstellt und muss nun warten bis Matti diesen Approved hat damit ich dann schauen kann ob es funktioniert hat. 
 
 ---
 ## Freitag
